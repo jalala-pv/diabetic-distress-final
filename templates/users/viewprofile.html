@@ -1,0 +1,196 @@
+{% extends 'users/users_home.html' %}
+{% block body %}
+
+<style>
+    .profile-wrap { max-width: 900px; margin: 0 auto; }
+
+    /* Hero */
+    .profile-hero {
+        background: linear-gradient(135deg, #071318, #0d2535);
+        border: 1px solid rgba(0,180,216,0.15);
+        border-radius: 20px;
+        padding: 36px;
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        margin-bottom: 24px;
+        position: relative; overflow: hidden;
+    }
+
+    .profile-hero::before {
+        content:''; position:absolute; top:-40px; right:-40px;
+        width:220px; height:220px; border-radius:50%;
+        background: radial-gradient(circle,rgba(0,180,216,0.1),transparent 70%);
+    }
+
+    .profile-avatar {
+        width: 120px; height: 120px; border-radius: 16px;
+        object-fit: cover; border: 3px solid rgba(0,180,216,0.35);
+        box-shadow: 0 0 24px rgba(0,180,216,0.2);
+        flex-shrink: 0; background: #0d1f27;
+    }
+
+    .profile-hero-info h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 1.8rem; font-weight: 700; color: #e8f4f8; margin-bottom: 6px;
+    }
+
+    .profile-hero-info p { color: #6b8fa3; font-size: 0.9rem; margin:0; }
+
+    .profile-badge {
+        display:inline-flex; align-items:center; gap:6px;
+        background: rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.2);
+        border-radius:50px; padding:4px 12px; font-size:0.75rem; color:#34d399; font-weight:600;
+        margin-top:10px;
+    }
+
+    /* Cards */
+    .prof-card {
+        background: #071318; border: 1px solid rgba(0,180,216,0.12);
+        border-radius: 18px; margin-bottom: 20px; overflow: hidden;
+    }
+
+    .prof-card-hdr {
+        background: #0d1f27; padding: 18px 24px;
+        border-bottom: 1px solid rgba(0,180,216,0.1);
+        display: flex; align-items: center; gap: 10px;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.95rem; font-weight: 700; color: #00b4d8;
+    }
+
+    .prof-card-body { padding: 24px; }
+
+    /* Fields */
+    .profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+    .profile-row {
+        display: flex; flex-direction: column; gap: 5px;
+        padding: 16px 20px;
+        border-bottom: 1px solid rgba(0,180,216,0.06);
+    }
+    .profile-grid .profile-row:nth-child(odd) { border-right: 1px solid rgba(0,180,216,0.06); }
+
+    .profile-row:last-child { border-bottom: none; }
+
+    .profile-fld-label {
+        font-size: 0.72rem; font-weight: 600;
+        text-transform: uppercase; letter-spacing: 0.5px;
+        color: #6b8fa3;
+    }
+
+    .profile-fld-value {
+        font-size: 0.95rem; font-weight: 500; color: #e8f4f8;
+    }
+
+    /* Actions */
+    .prof-actions {
+        display: flex; gap: 12px; margin-top: 8px;
+    }
+
+    .btn-teal {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 12px 24px;
+        background: linear-gradient(135deg,#00b4d8,#0096c7);
+        border: none; border-radius: 10px; color: #020c10;
+        font-family: 'Space Grotesk',sans-serif; font-size: 0.9rem; font-weight: 700;
+        cursor: pointer; text-decoration: none; transition: all 0.3s;
+        box-shadow: 0 4px 14px rgba(0,180,216,0.3);
+    }
+
+    .btn-teal:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(0,180,216,.45); color:#020c10; text-decoration:none; }
+
+    .btn-outline {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 11px 24px;
+        background: transparent;
+        border: 1px solid rgba(0,180,216,0.3); border-radius: 10px; color: #00b4d8;
+        font-size: 0.9rem; font-weight: 600; text-decoration: none; transition: all 0.3s;
+    }
+
+    .btn-outline:hover { background: rgba(0,180,216,0.08); color:#00b4d8; text-decoration:none; }
+
+    @media (max-width:700px) {
+        .profile-hero { flex-direction:column; text-align:center; }
+        .profile-grid { grid-template-columns:1fr; }
+        .profile-grid .profile-row:nth-child(odd) { border-right:none; }
+    }
+</style>
+
+<div class="profile-wrap">
+
+    <!-- Hero -->
+    <div class="profile-hero">
+        <img src="{{ data.photo }}" alt="Profile Photo" class="profile-avatar">
+        <div class="profile-hero-info">
+            <h2>{{ data.name }}</h2>
+            <p><i class="fas fa-envelope me-2"></i>{{ data.email }}</p>
+            <div class="profile-badge"><span style="width:6px;height:6px;background:#34d399;border-radius:50%;"></span> Active Patient</div>
+        </div>
+    </div>
+
+    <!-- Personal Info -->
+    <div class="prof-card">
+        <div class="prof-card-hdr"><i class="fas fa-user"></i> Personal Information</div>
+        <div class="profile-grid">
+            <div class="profile-row">
+                <span class="profile-fld-label">Full Name</span>
+                <span class="profile-fld-value">{{ data.name }}</span>
+            </div>
+            <div class="profile-row">
+                <span class="profile-fld-label">Gender</span>
+                <span class="profile-fld-value">
+                    {% if data.gender == 'male' %}<i class="fas fa-mars me-1" style="color:#48cae4;"></i>Male
+                    {% elif data.gender == 'female' %}<i class="fas fa-venus me-1" style="color:#f9a8d4;"></i>Female
+                    {% else %}{{ data.gender }}{% endif %}
+                </span>
+            </div>
+            <div class="profile-row">
+                <span class="profile-fld-label">Date of Birth</span>
+                <span class="profile-fld-value">{{ data.dob }}</span>
+            </div>
+            <div class="profile-row">
+                <span class="profile-fld-label">Email Address</span>
+                <span class="profile-fld-value">{{ data.email }}</span>
+            </div>
+            <div class="profile-row">
+                <span class="profile-fld-label">Phone Number</span>
+                <span class="profile-fld-value">{{ data.phone }}</span>
+            </div>
+        </div>
+    </div>
+
+{#    <!-- Address Info -->#}
+{#    <div class="prof-card">#}
+{#        <div class="prof-card-hdr"><i class="fas fa-map-marker-alt"></i> Address Information</div>#}
+{#        <div class="profile-grid">#}
+{#            <div class="profile-row">#}
+{#                <span class="profile-fld-label">Place / Area</span>#}
+{#                <span class="profile-fld-value">{{ data.place }}</span>#}
+{#            </div>#}
+{#            <div class="profile-row">#}
+{#                <span class="profile-fld-label">City / Town</span>#}
+{#                <span class="profile-fld-value">{{ data.city }}</span>#}
+{#            </div>#}
+{#            <div class="profile-row">#}
+{#                <span class="profile-fld-label">District</span>#}
+{#                <span class="profile-fld-value">{{ data.district|default:"Not provided" }}</span>#}
+{#            </div>#}
+{#            <div class="profile-row">#}
+{#                <span class="profile-fld-label">State</span>#}
+{#                <span class="profile-fld-value">{{ data.state }}</span>#}
+{#            </div>#}
+{#            <div class="profile-row">#}
+{#                <span class="profile-fld-label">Pincode</span>#}
+{#                <span class="profile-fld-value">{{ data.pin }}</span>#}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+
+    <!-- Actions -->
+    <div class="prof-actions">
+        <a href="/myapp/user_home/" class="btn-outline"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        <a href="/myapp/editprofile_get/{{ data.id }}" class="btn-teal"><i class="fas fa-edit"></i> Edit Profile</a>
+    </div>
+
+</div>
+
+{% endblock %}

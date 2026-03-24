@@ -1,0 +1,37 @@
+{% extends 'admins/admin_home.html' %}
+{% block body %}
+<style>
+    .form-wrap { max-width: 520px; margin: 0 auto; }
+    .form-card { background: #071318; border: 1px solid rgba(0,180,216,0.12); border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.4); }
+    .form-card-hdr { background: #0d1f27; border-bottom: 1px solid rgba(0,180,216,.12); padding: 28px; text-align: center; }
+    .form-card-icon { width:56px; height:56px; border-radius:50%; background:rgba(0,180,216,.1); border:1px solid rgba(0,180,216,.2); display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#00b4d8; margin:0 auto 12px; }
+    .form-card-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.3rem; font-weight:700; color:#e8f4f8; margin-bottom:5px; }
+    .form-card-hdr p { color:#6b8fa3; font-size:.85rem; margin:0; }
+    .form-card-body { padding:28px; }
+    .f-label { display:block; font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.5px; color:#6b8fa3; margin-bottom:8px; }
+    .f-area { width:100%; background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:10px; padding:14px; color:#e8f4f8; font-family:'Inter',sans-serif; font-size:.9rem; resize:vertical; min-height:180px; outline:none; transition:all .3s; }
+    .f-area:focus { border-color:#00b4d8; box-shadow:0 0 0 3px rgba(0,180,216,.1); }
+    .f-area::placeholder { color:rgba(107,143,163,.5); }
+    .btn-submit { display:block; width:100%; margin-top:20px; padding:13px; background:linear-gradient(135deg,#00b4d8,#0096c7); border:none; border-radius:10px; color:#020c10; font-family:'Space Grotesk',sans-serif; font-size:.95rem; font-weight:700; cursor:pointer; transition:all .3s; box-shadow:0 4px 14px rgba(0,180,216,.3); }
+    .btn-submit:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(0,180,216,.45); }
+</style>
+
+<div class="form-wrap">
+    <div class="form-card">
+        <div class="form-card-hdr">
+            <div class="form-card-icon"><i class="fas fa-reply"></i></div>
+            <h2>Send Reply</h2>
+            <p>Respond to the user's complaint below</p>
+        </div>
+        <div class="form-card-body">
+            <form method="post" action="/myapp/sentreply_post/">
+                {% csrf_token %}
+                <input type="hidden" name="id" value="{{ id }}">
+                <label class="f-label">Your Reply <span style="color:#f87171;">*</span></label>
+                <textarea class="f-area" id="reply" name="reply" placeholder="Write your reply here..." required></textarea>
+                <button type="submit" class="btn-submit"><i class="fas fa-paper-plane me-2"></i>Send Reply</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

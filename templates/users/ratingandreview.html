@@ -1,0 +1,105 @@
+{% extends 'users/users_home.html' %}
+{% block body %}
+<style>
+    .form-wrap { max-width: 640px; margin: 0 auto; }
+    .form-card { background: #071318; border: 1px solid rgba(0,180,216,0.12); border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.4); }
+    .form-card-hdr { background: #0d1f27; border-bottom: 1px solid rgba(0,180,216,.12); padding: 28px; text-align: center; }
+    .form-card-icon { width:64px; height:64px; border-radius:50%; background:rgba(0,180,216,.1); border:1px solid rgba(0,180,216,.2); display:flex; align-items:center; justify-content:center; font-size:1.6rem; color:#00b4d8; margin:0 auto 14px; }
+    .form-card-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.4rem; font-weight:700; color:#e8f4f8; margin-bottom:5px; }
+    .form-card-hdr p { color:#6b8fa3; font-size:.88rem; margin:0; }
+    .form-card-body { padding:30px; }
+    .f-label { display:block; font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.5px; color:#6b8fa3; margin-bottom:10px; }
+
+    /* Star rating */
+    .star-row { display:flex; gap:12px; justify-content:center; margin:8px 0 16px; }
+    .star-opt input { display:none; }
+    .star-opt label { font-size:2.8rem; color:rgba(107,143,163,.4); cursor:pointer; transition:all .2s; display:block; }
+    .star-opt label:hover, .star-opt label.lit { color:#00b4d8; transform:scale(1.1); filter:drop-shadow(0 0 8px rgba(0,180,216,.4)); }
+
+    .f-area { width:100%; background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:10px; padding:14px; color:#e8f4f8; font-family:'Inter',sans-serif; font-size:.9rem; resize:vertical; min-height:160px; outline:none; transition:all .3s; }
+    .f-area:focus { border-color:#00b4d8; box-shadow:0 0 0 3px rgba(0,180,216,.1); }
+    .f-area::placeholder { color:rgba(107,143,163,.5); }
+    .error-msg { color:#f87171; font-size:.77rem; margin-top:5px; display:none; }
+    .error-msg.show { display:block; }
+    .f-sep { height:1px; background:rgba(0,180,216,.08); margin:22px 0; }
+    .f-actions { display:flex; gap:12px; margin-top:22px; }
+    .btn-teal { flex:1; padding:13px; background:linear-gradient(135deg,#00b4d8,#0096c7); border:none; border-radius:10px; color:#020c10; font-family:'Space Grotesk',sans-serif; font-size:.95rem; font-weight:700; cursor:pointer; transition:all .3s; box-shadow:0 4px 14px rgba(0,180,216,.3); }
+    .btn-teal:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(0,180,216,.45); }
+    .btn-outline { padding:12px 20px; background:transparent; border:1px solid rgba(0,180,216,.2); border-radius:10px; color:#6b8fa3; text-decoration:none; font-size:.9rem; text-align:center; transition:all .3s; }
+    .btn-outline:hover { border-color:#00b4d8; color:#00b4d8; text-decoration:none; }
+</style>
+
+<div class="form-wrap">
+    <div class="form-card">
+        <div class="form-card-hdr">
+            <div class="form-card-icon"><i class="fas fa-star"></i></div>
+            <h2>Share Your Feedback</h2>
+            <p>Your review helps us improve the platform for everyone</p>
+        </div>
+        <div class="form-card-body">
+            <form id="reviewForm" action="/myapp/ratingandreview_post/" method="POST">
+                {% csrf_token %}
+
+                <label class="f-label">Rate Your Experience <span style="color:#f87171;">*</span></label>
+                <div class="star-row" id="starRating">
+                    {% for i in "12345" %}
+                    <div class="star-opt">
+                        <input type="radio" name="rating" id="rate{{i}}" value="{{i}}" required>
+                        <label for="rate{{i}}"><i class="fas fa-star"></i></label>
+                    </div>
+                    {% endfor %}
+                </div>
+                <div class="error-msg" id="ratingError">Please select a rating</div>
+
+                <div class="f-sep"></div>
+
+                <label class="f-label">Your Review <span style="color:#f87171;">*</span></label>
+                <textarea class="f-area" id="reviewText" name="review" required maxlength="1000"
+                    placeholder="Share your experience with the platform..."></textarea>
+                <div class="error-msg" id="reviewError">Review must be at least 10 characters</div>
+
+                <div class="f-actions">
+                    <a href="/myapp/view_rating/" class="btn-outline">Cancel</a>
+                    <button type="submit" class="btn-teal"><i class="fas fa-paper-plane me-2"></i>Submit Review</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+const rInputs = document.querySelectorAll('input[name="rating"]');
+const sOpts = document.querySelectorAll('.star-opt');
+
+function setStars(n) {
+    sOpts.forEach((o, i) => {
+        const lbl = o.querySelector('label');
+        if (i <= n) lbl.classList.add('lit');
+        else lbl.classList.remove('lit');
+    });
+}
+
+sOpts.forEach((o, idx) => {
+    o.querySelector('label').addEventListener('click', () => {
+        rInputs[idx].checked = true;
+        setStars(idx);
+        document.getElementById('ratingError').classList.remove('show');
+    });
+    o.querySelector('label').addEventListener('mouseenter', () => setStars(idx));
+});
+
+document.getElementById('starRating').addEventListener('mouseleave', () => {
+    const sel = document.querySelector('input[name="rating"]:checked');
+    if (sel) setStars(Array.from(rInputs).indexOf(sel));
+    else setStars(-1);
+});
+
+document.getElementById('reviewForm').addEventListener('submit', function(e) {
+    let ok = true;
+    if (!document.querySelector('input[name="rating"]:checked')) { document.getElementById('ratingError').classList.add('show'); ok=false; }
+    if (document.getElementById('reviewText').value.trim().length < 10) { document.getElementById('reviewError').classList.add('show'); ok=false; }
+    else document.getElementById('reviewError').classList.remove('show');
+    if (!ok) e.preventDefault();
+});
+</script>
+{% endblock %}

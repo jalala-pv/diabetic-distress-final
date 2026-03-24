@@ -1,0 +1,67 @@
+{% extends 'users/users_home.html' %}
+{% block body %}
+<style>
+    .form-wrap { max-width: 640px; margin: 0 auto; }
+    .form-card { background: #071318; border: 1px solid rgba(0,180,216,0.12); border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.4); }
+    .form-card-hdr { background: #0d1f27; border-bottom: 1px solid rgba(0,180,216,.12); padding: 28px; text-align: center; }
+    .form-card-icon { width:64px; height:64px; border-radius:50%; background:rgba(0,180,216,.1); border:1px solid rgba(0,180,216,.2); display:flex; align-items:center; justify-content:center; font-size:1.6rem; color:#00b4d8; margin:0 auto 14px; }
+    .form-card-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.4rem; font-weight:700; color:#e8f4f8; margin-bottom:5px; }
+    .form-card-hdr p { color:#6b8fa3; font-size:.88rem; margin:0; }
+    .form-card-body { padding:30px; }
+    .f-label { display:block; font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.5px; color:#6b8fa3; margin-bottom:8px; }
+    .f-area { width:100%; background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:10px; padding:14px; color:#e8f4f8; font-family:'Inter',sans-serif; font-size:.9rem; resize:vertical; min-height:200px; outline:none; transition:all .3s; }
+    .f-area:focus { border-color:#00b4d8; box-shadow:0 0 0 3px rgba(0,180,216,.1); }
+    .f-area::placeholder { color:rgba(107,143,163,.5); }
+    .char-bar { width:100%; height:3px; background:rgba(0,180,216,.1); border-radius:2px; margin-top:8px; overflow:hidden; }
+    .char-fill { height:100%; background:linear-gradient(90deg,#00b4d8,#f59e0b,#ef4444); width:0%; transition:width .2s; border-radius:2px; }
+    .char-count { font-size:.75rem; color:#6b8fa3; text-align:right; margin-top:4px; }
+    .error-msg { color:#f87171; font-size:.77rem; margin-top:5px; display:none; }
+    .error-msg.show { display:block; }
+    .f-actions { display:flex; gap:12px; margin-top:24px; }
+    .btn-teal { flex:1; padding:13px; background:linear-gradient(135deg,#00b4d8,#0096c7); border:none; border-radius:10px; color:#020c10; font-family:'Space Grotesk',sans-serif; font-size:.95rem; font-weight:700; cursor:pointer; transition:all .3s; box-shadow:0 4px 14px rgba(0,180,216,.3); }
+    .btn-teal:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(0,180,216,.45); }
+    .btn-outline { padding:12px 20px; background:transparent; border:1px solid rgba(0,180,216,.2); border-radius:10px; color:#6b8fa3; text-decoration:none; font-size:.9rem; text-align:center; transition:all .3s; }
+    .btn-outline:hover { border-color:#00b4d8; color:#00b4d8; text-decoration:none; }
+    .info-tip { background:rgba(0,180,216,.08); border:1px solid rgba(0,180,216,.15); border-left:3px solid #00b4d8; border-radius:10px; padding:14px 16px; font-size:.85rem; color:#6b8fa3; margin-bottom:22px; }
+</style>
+
+<div class="form-wrap">
+    <div class="form-card">
+        <div class="form-card-hdr">
+            <div class="form-card-icon"><i class="fas fa-comment-alt"></i></div>
+            <h2>Send a Complaint</h2>
+            <p>Report any issue or concern — our team will respond promptly</p>
+        </div>
+        <div class="form-card-body">
+            <div class="info-tip"><i class="fas fa-lightbulb me-2" style="color:#00b4d8;"></i>Be as detailed as possible — include what happened and when it occurred.</div>
+            <form id="complaintForm" action="/myapp/sentcomplaint_post/" method="POST">
+                {% csrf_token %}
+                <label class="f-label">Your Complaint <span style="color:#f87171;">*</span></label>
+                <textarea class="f-area" id="complaint" name="sentcomplaint" maxlength="1000" required
+                    placeholder="Describe your complaint in detail. Include what happened and when..."></textarea>
+                <div class="char-bar"><div class="char-fill" id="cFill"></div></div>
+                <div class="char-count" id="cCount">0 / 1000</div>
+                <div class="error-msg" id="cErr">Complaint must be at least 10 characters long</div>
+                <div class="f-actions">
+                    <a href="/myapp/user_home/" class="btn-outline">Cancel</a>
+                    <button type="submit" class="btn-teal"><i class="fas fa-paper-plane me-2"></i>Submit Complaint</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+const ta = document.getElementById('complaint');
+ta.addEventListener('input', function(){
+    const n = this.value.length, mx = this.maxLength;
+    document.getElementById('cCount').textContent = n+' / '+mx;
+    document.getElementById('cFill').style.width = (n/mx*100)+'%';
+});
+document.getElementById('complaintForm').addEventListener('submit', function(e){
+    const v = ta.value.trim();
+    if(v.length < 10){ e.preventDefault(); document.getElementById('cErr').classList.add('show'); }
+    else { document.getElementById('cErr').classList.remove('show'); }
+});
+</script>
+{% endblock %}

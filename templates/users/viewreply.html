@@ -1,0 +1,76 @@
+{% extends 'users/users_home.html' %}
+{% block body %}
+<style>
+    .data-hdr { display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; flex-wrap:wrap; gap:12px; }
+    .data-hdr-left { display:flex; align-items:center; gap:10px; }
+    .data-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.1rem; font-weight:700; color:#e8f4f8; }
+    .filter-row { display:flex; gap:14px; margin-bottom:18px; flex-wrap:wrap; }
+    .filter-grp { display:flex; flex-direction:column; gap:4px; }
+    .filter-grp label { font-size:.72rem; font-weight:600; text-transform:uppercase; letter-spacing:.5px; color:#6b8fa3; }
+    .filter-grp input[type="date"] { background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:8px; padding:8px 12px; color:#e8f4f8; font-size:.85rem; outline:none; transition:all .3s; }
+    .filter-grp input[type="date"]:focus { border-color:#00b4d8; }
+    .filter-grp input[type="date"]::-webkit-calendar-picker-indicator { filter:invert(0.6); }
+    .btn-new { display:inline-flex; align-items:center; gap:7px; padding:9px 18px; background:linear-gradient(135deg,#00b4d8,#0096c7); border:none; border-radius:9px; color:#020c10; font-family:'Space Grotesk',sans-serif; font-size:.85rem; font-weight:700; cursor:pointer; text-decoration:none; box-shadow:0 4px 12px rgba(0,180,216,.3); transition:all .3s; }
+    .btn-new:hover { transform:translateY(-2px); box-shadow:0 8px 18px rgba(0,180,216,.45); color:#020c10; text-decoration:none; }
+    .empty-box { text-align:center; padding:48px; color:#6b8fa3; }
+    .empty-box i { font-size:3rem; margin-bottom:12px; display:block; }
+</style>
+
+<div class="data-hdr">
+    <div class="data-hdr-left">
+        <i class="fas fa-inbox" style="color:#00b4d8;"></i>
+        <h2>My Complaint Replies</h2>
+    </div>
+    <a href="/myapp/sentcomplaint_get/" class="btn-new"><i class="fas fa-plus"></i> New Complaint</a>
+</div>
+
+<div class="filter-row">
+    <div class="filter-grp"><label>From Date</label><input type="date" id="fromDate"></div>
+    <div class="filter-grp"><label>To Date</label><input type="date" id="toDate"></div>
+</div>
+
+{% if data %}
+<div style="overflow-x:auto;">
+    <table class="table" id="complaintTable">
+        <thead>
+            <tr><th>#</th><th>Date</th><th>Complaint</th><th>Reply</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+            {% for i in data %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td>{{ i.date }}</td>
+                <td style="max-width:250px;font-size:.85rem;">{{ i.complaint }}</td>
+                <td style="max-width:250px;font-size:.85rem;">{{ i.reply|default:"Awaiting reply..." }}</td>
+                <td>
+                    {% if i.status == 'resolved' or i.status == 'Resolved' %}<span class="badge-green">Resolved</span>
+                    {% elif i.status == 'pending' or i.status == 'Pending' %}<span style="background:rgba(245,158,11,.12);color:#fbbf24;border:1px solid rgba(245,158,11,.2);padding:4px 10px;border-radius:6px;font-size:.75rem;font-weight:600;">Pending</span>
+                    {% else %}<span class="badge-teal">{{ i.status }}</span>{% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% else %}
+<div class="empty-box">
+    <i class="fas fa-inbox"></i>
+    <p>No complaints submitted yet</p>
+</div>
+{% endif %}
+
+{% block scripts %}
+<script>
+$.fn.dataTable.ext.search.push(function(s, data) {
+    const min=document.getElementById('fromDate').value, max=document.getElementById('toDate').value;
+    const d=new Date(data[1]);
+    if ((!min||d>=new Date(min))&&(!max||d<=new Date(max))) return true;
+    return false;
+});
+$(document).ready(function(){
+    const t=$('#complaintTable').DataTable({pageLength:10,order:[[1,'desc']}); });
+    $('#fromDate,#toDate').on('change',function(){t.draw();});
+});
+</script>
+{% endblock %}
+{% endblock %}

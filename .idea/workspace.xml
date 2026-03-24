@@ -1,0 +1,1564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="8f398c07-4858-4b5b-89a8-5231c2575532" name="Default" comment="Merge branch 'main' of https://github.com/jalala-pv/diabetes-prediction-projectlast&#10;&#10;# Conflicts:&#10;#&#9;README.md">
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata.keystream" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata.keystream.len" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata.len" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata.values.at" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata_i" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/_metadata_/metadata_i.len" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/01-21-2026-14-21-03.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/01-22-2026-11-22-23.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/01-53-2026-02-53-58.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/04-20-2026-13-20-55.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/07-29-2026-21-29-46.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/15-47-2026-13-47-44.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/15-49-2026-13-49-30.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/18-05-2026-22-05-11.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/18-33-2026-12-33-37.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/18-45-2026-22-45-37.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/19-11-2026-14-11-52.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/19-17-2026-00-17-54.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/19-43-2026-12-43-58.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/21-21-2026-16-21-09.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/21-54-2026-01-54-15.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/media/21-54-2026-01-54-29.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/about.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/carousel-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/carousel-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/service-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/service-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/service-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/service-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/team-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/team-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/team-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/team-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/img/team-5.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/bg/bg.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/ajax-loader.gif" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/Flaticon.eot" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/Flaticon.ttf" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/Flaticon.woff" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/license/license.pdf" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/icomoon/icomoon.eot" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/icomoon/icomoon.ttf" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/icomoon/icomoon.woff" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/fonts/ionicons.eot" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/fonts/ionicons.ttf" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/fonts/ionicons.woff" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/fonts/ionicons.woff2" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/open-iconic/open-iconic.eot" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/open-iconic/open-iconic.otf" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/open-iconic/open-iconic.ttf" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/open-iconic/open-iconic.woff" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/about.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/bg_1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/bg_2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/bg_3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/bg_4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/burger-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/burger-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/burger-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dessert-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dessert-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dessert-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dessert-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dessert-5.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dessert-6.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-11.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-5.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-6.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-7.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/dish-8.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-5.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-6.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-7.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-8.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/drink-9.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/gallery-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/gallery-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/gallery-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/gallery-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/image_1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/image_2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/image_3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/image_4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/image_5.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/image_6.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/loc.png" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/menu-1.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/menu-2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/menu-3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/menu-4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/person_2.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/person_3.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/images/person_4.jpg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.gitignore" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/dataSources/5fc9850b-02a4-47f7-a00e-b432e3e3211c/storage.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/diabeticdistress.iml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/misc.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/modules.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/vcs.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/README.md" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/diabeticdistress/__init__.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/diabeticdistress/asgi.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/diabeticdistress/settings.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/diabeticdistress/urls.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/diabeticdistress/wsgi.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/manage.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/__init__.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/admin.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/apps.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/diabetes_balanced_high_quality_dataset.csv" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/lr_training_code.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/migrations/0001_initial.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/migrations/__init__.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/models.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/Login/README.md" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/Login/script.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/Login/style.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/css/bootstrap.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/css/style.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/js/main.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/animate/animate.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/animate/animate.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/easing/easing.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/easing/easing.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/waypoints/links.php" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/waypoints/waypoints.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/wow/wow.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/admin/lib/wow/wow.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/about.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/blog-single.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/blog.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/cart.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/checkout.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/contact.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/animate.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/aos.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/bootstrap-datepicker.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/bootstrap.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/bootstrap/bootstrap-grid.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/bootstrap/bootstrap-reboot.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/css/bootstrap-reboot.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/css/mixins/_text-hide.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/flaticon.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/icomoon.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/ionicons.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/jquery.timepicker.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/magnific-popup.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/open-iconic-bootstrap.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/owl.carousel.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/owl.theme.default.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/css/style.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/backup.txt" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/Flaticon.svg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/_flaticon.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/flaticon.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/flaticon/font/flaticon.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/icomoon/icomoon.svg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/css/_ionicons.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/css/ionicons.min.css" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/ionicons/fonts/ionicons.svg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/fonts/open-iconic/open-iconic.svg" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/index.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/aos.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/bootstrap-datepicker.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/bootstrap.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/google-map.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery-3.2.1.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery-migrate-3.0.1.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.animateNumber.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.easing.1.3.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.magnific-popup.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.stellar.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.timepicker.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/jquery.waypoints.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/main.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/owl.carousel.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/popper.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/range.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/js/scrollax.min.js" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/menu.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/prepros-6.config" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/product-single.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_alert.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_badge.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_breadcrumb.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_button-group.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_buttons.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_card.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_carousel.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_close.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_code.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_custom-forms.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_dropdown.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_forms.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_functions.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_grid.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_images.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_input-group.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_jumbotron.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_list-group.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_media.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_mixins.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_modal.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_nav.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_navbar.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_pagination.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_popover.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_print.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_progress.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_reboot.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_root.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_tables.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_tooltip.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_transitions.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_type.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_utilities.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/_variables.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/bootstrap-grid.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/bootstrap-reboot.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/bootstrap.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_alert.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_background-variant.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_badge.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_border-radius.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_box-shadow.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_breakpoints.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_buttons.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_caret.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_clearfix.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_float.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_forms.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_gradients.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_grid-framework.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_grid.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_hover.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_image.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_list-group.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_lists.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_nav-divider.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_pagination.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_reset-text.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_resize.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_screen-reader.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_size.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_table-row.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_text-emphasis.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_text-hide.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_text-truncate.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_transition.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/mixins/_visibility.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_align.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_background.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_borders.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_clearfix.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_display.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_embed.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_flex.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_float.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_position.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_screenreaders.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_shadows.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_sizing.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_spacing.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_text.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/bootstrap/utilities/_visibility.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/scss/style.scss" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/services.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/static/users/shop.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/tests.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/train_model.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/urls.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/views.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/myapp/xg_boost_training.py" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/admin_home.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/changepassword.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/sentreply.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/viewblockeduser.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/viewcomplaint.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/viewfeedback.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/viewlogs.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/admins/viewuser.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/login.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/changepassword.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/editprofile.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/new_lr_upload.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/new_randomupload.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/new_xgbupload.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/ratingandreview.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/sentcomplaint.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/signup.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/users_home.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/view_rating.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/viewprofile.html" />
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/templates/users/viewreply.html" />
+    </list>
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CoverageDataManager">
+    <SUITE FILE_PATH="coverage/diabeticdistress_master$rf_training.coverage" NAME="rf_training Coverage Results" MODIFIED="1772348026102" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+    <SUITE FILE_PATH="coverage/diabeticdistresslevel_main$lnew.coverage" NAME="lnew Coverage Results" MODIFIED="1773650751556" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+    <SUITE FILE_PATH="coverage/diabeticdistresslevel_main$lr_training_code.coverage" NAME="lr_training_code Coverage Results" MODIFIED="1774273665347" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+    <SUITE FILE_PATH="coverage/diabeticdistresslevel_main$Test__db_sqlite3.coverage" NAME="Test: db.sqlite3 Coverage Results" MODIFIED="1773919656332" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/diabeticdistress_master$train_model.coverage" NAME="train_model Coverage Results" MODIFIED="1772777216322" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+    <SUITE FILE_PATH="coverage/diabeticdistresslevel_main$xg_boost_training.coverage" NAME="xg_boost_training Coverage Results" MODIFIED="1774276592316" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+    <SUITE FILE_PATH="coverage/diabeticdistress_master$Test__myapp_randomforest_dataset_csv.coverage" NAME="Test: myapp.randomforest_dataset.csv Coverage Results" MODIFIED="1772726264280" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/diabeticdistresslevel_main$train_model.coverage" NAME="train_model Coverage Results" MODIFIED="1774273661719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_TABLE_DETAILS" value="true" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="450">
+      <file leaf-file-name="views.py" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/myapp/views.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="326">
+              <caret line="667" column="0" lean-forward="true" selection-start-line="667" selection-start-column="0" selection-end-line="667" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="models.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/myapp/models.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="925">
+              <caret line="38" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="38" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name=".gitignore" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/.gitignore">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="150">
+              <caret line="6" column="9" lean-forward="false" selection-start-line="6" selection-start-column="9" selection-end-line="6" selection-end-column="9" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="README.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/README.md">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="1625">
+              <caret line="65" column="0" lean-forward="false" selection-start-line="65" selection-start-column="0" selection-end-line="65" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="new_randomupload.html" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/templates/users/new_randomupload.html">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="3750">
+              <caret line="150" column="14" lean-forward="false" selection-start-line="150" selection-start-column="14" selection-end-line="150" selection-end-column="14" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="new_lr_upload.html" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/templates/users/new_lr_upload.html">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="1075">
+              <caret line="43" column="20" lean-forward="false" selection-start-line="43" selection-start-column="20" selection-end-line="43" selection-end-column="20" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="new_xgbupload.html" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/templates/users/new_xgbupload.html">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="2450">
+              <caret line="98" column="0" lean-forward="false" selection-start-line="98" selection-start-column="0" selection-end-line="98" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="train_model.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/myapp/train_model.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="950">
+              <caret line="46" column="36" lean-forward="false" selection-start-line="46" selection-start-column="36" selection-end-line="46" selection-end-column="36" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="lr_training_code.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/myapp/lr_training_code.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="925">
+              <caret line="47" column="2" lean-forward="false" selection-start-line="47" selection-start-column="2" selection-end-line="47" selection-end-column="2" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="xg_boost_training.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/myapp/xg_boost_training.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="950">
+              <caret line="57" column="91" lean-forward="false" selection-start-line="57" selection-start-column="91" selection-end-line="57" selection-end-column="91" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>lib</find>
+      <find>assets</find>
+      <find>forms</find>
+      <find>input</find>
+      <find>img</find>
+      <find>script.js</find>
+      <find>style.css</find>
+      <find>city</find>
+      <find>pin</find>
+      <find>state</find>
+      <find>form</find>
+      <find>fonts</find>
+      <find>images</find>
+      <find>js</find>
+      <find>css</find>
+      <find>contact</find>
+      <find>health sco</find>
+      <find>health dash</find>
+      <find>Log</find>
+      <find>logo</find>
+      <find>block</find>
+      <find>logout</find>
+      <find>viewuser_get</find>
+      <find>upload_logs_post</find>
+      <find>user</find>
+      <find>new_upload_xgb_logs_post</find>
+      <find>to_num</find>
+      <find>new_upload_lr_logs_post</find>
+      <find>new_upload_logs_post</find>
+    </findStrings>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="PUSH_TAGS">
+      <GitPushTagMode />
+    </option>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/templates/users/forgetpassword.html" />
+        <option value="$PROJECT_DIR$/templates/forgetpassword.html" />
+        <option value="$PROJECT_DIR$/templates/admin_login.html" />
+        <option value="$PROJECT_DIR$/myapp/static/Login/script.js" />
+        <option value="$PROJECT_DIR$/myapp/static/Login/style.css" />
+        <option value="$PROJECT_DIR$/diabeticdistress/settings.py" />
+        <option value="$PROJECT_DIR$/diabeticdistress/urls.py" />
+        <option value="$PROJECT_DIR$/myapp/models.py" />
+        <option value="$PROJECT_DIR$/templates/users/sentcomplaint.html" />
+        <option value="$PROJECT_DIR$/templates/users/view_rating.html" />
+        <option value="$PROJECT_DIR$/templates/users/viewreply.html" />
+        <option value="$PROJECT_DIR$/templates/admins/viewcomplaint.html" />
+        <option value="$PROJECT_DIR$/templates/result.html" />
+        <option value="$PROJECT_DIR$/templates/admins/sentreply.html" />
+        <option value="$PROJECT_DIR$/templates/admins/viewlogs.html" />
+        <option value="$PROJECT_DIR$/templates/admins/viewblockeduser.html" />
+        <option value="$PROJECT_DIR$/templates/login.html" />
+        <option value="$PROJECT_DIR$/templates/users/signup.html" />
+        <option value="$PROJECT_DIR$/templates/admins/viewfeedback.html" />
+        <option value="$PROJECT_DIR$/templates/users/changepassword.html" />
+        <option value="$PROJECT_DIR$/templates/admins/changepassword.html" />
+        <option value="$PROJECT_DIR$/templates/users/ratingandreview.html" />
+        <option value="$PROJECT_DIR$/README.md" />
+        <option value="$PROJECT_DIR$/myapp/rf_training.py" />
+        <option value="$PROJECT_DIR$/myapp/lnew.py" />
+        <option value="$PROJECT_DIR$/templates/users/new_xgb_upload.html" />
+        <option value="$PROJECT_DIR$/templates/users/randomupload.html" />
+        <option value="$PROJECT_DIR$/templates/users/new_lr_upload.html" />
+        <option value="$PROJECT_DIR$/templates/users/new_randomupload.html" />
+        <option value="$PROJECT_DIR$/myapp/urls.py" />
+        <option value="$PROJECT_DIR$/myapp/train_model.py" />
+        <option value="$PROJECT_DIR$/templates/users/viewprofile.html" />
+        <option value="$PROJECT_DIR$/templates/users/editprofile.html" />
+        <option value="$PROJECT_DIR$/templates/users/users_home.html" />
+        <option value="$PROJECT_DIR$/templates/admins/admin_home.html" />
+        <option value="$PROJECT_DIR$/templates/admins/viewuser.html" />
+        <option value="$PROJECT_DIR$/myapp/lr_training_code.py" />
+        <option value="$PROJECT_DIR$/myapp/xg_boost_training.py" />
+        <option value="$PROJECT_DIR$/myapp/views.py" />
+        <option value="$PROJECT_DIR$/templates/users/new_xgbupload.html" />
+        <option value="$PROJECT_DIR$/.gitignore" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-9" />
+    <option name="y" value="-9" />
+    <option name="width" value="1938" />
+    <option name="height" value="1038" />
+  </component>
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+      <manualOrder />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scratches" />
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="External Libraries" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ExternalLibrariesNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="&lt; Python 3.12.0 (C:\Python312\python.exe) &gt;" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.NamedLibraryElementNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="External Libraries" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ExternalLibrariesNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="&lt; Python 3.12.0 (C:\Python312\python.exe) &gt;" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.NamedLibraryElementNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="Python312" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="templates" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="templates" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="users" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="myapp" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="media" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistresslevel-main" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="diabeticdistress" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="SearchEverywhereHistoryKey" value="view_&#9;null&#9;null&#10;new_upload&#9;null&#9;null&#10;upload&#9;null&#9;null&#10;login&#9;FILE&#9;file://D:/pgs4projectseminar/project/diabeticdistresslevel-main/templates/login.html&#10;admin&#9;null&#9;null&#10;scaler&#9;null&#9;null&#10;xgb&#9;null&#9;null&#10;viewreplyget&#9;null&#9;null&#10;sent compl&#9;FILE&#9;file://D:/diabeticdistress-master-01-03-26/diabeticdistress-master/templates/users/sentcomplaint.html&#10;view pro&#9;null&#9;null&#10;viewlogsget&#9;null&#9;null&#10;view blocked&#9;null&#9;null&#10;view user&#9;null&#9;null&#10;signup&#9;null&#9;null&#10;forgetpassword&#9;null&#9;null&#10;terminal&#9;ACTION&#9;ActivateTerminalToolWindow&#10;termi&#9;ACTION&#9;ActivateTerminalToolWindow" />
+    <property name="settings.editor.selected.configurable" value="com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="com.intellij.database.dataSource.DataSourceTemplate" value="Sqlite (Xerial)" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\pgs4projectseminar\project\diabeticdistresslevel-main\myapp" />
+      <recent name="D:\project_14-03-26\diabeticdistresslevel-main-14-03-26\diabeticdistresslevel-main\templates\users" />
+      <recent name="C:\Users\amaya\Desktop\mes mca\diabeticdistress-master\diabeticdistresslevel-main\diabeticdistresslevel-main\templates\users" />
+      <recent name="D:\diabeticdistress-master-01-03-26\diabeticdistress-master\myapp" />
+      <recent name="D:\diabeticdistress-master-01-03-26\diabeticdistress-master\templates\users" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\pvjal\PycharmProjects\diabeticdistress\templates" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager" selected="Python.xg_boost_training">
+    <configuration default="false" name="Test: myapp.randomforest_dataset.csv" type="DjangoTestsConfigurationType" factoryName="Django tests" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="myapp.randomforest_dataset.csv" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="false" name="lr_training_code" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myapp" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myapp/lr_training_code.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="false" name="xg_boost_training" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myapp" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myapp/xg_boost_training.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="false" name="lnew" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myapp" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myapp/lnew.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="false" name="Test: db.sqlite3" type="DjangoTestsConfigurationType" factoryName="Django tests" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="db.sqlite3" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="DjangoTestsConfigurationType" factoryName="Django tests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerJest" factoryName="Jest">
+      <node-interpreter value="project" />
+      <working-dir value="" />
+      <envs />
+      <scope-kind value="ALL" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerProtractor" factoryName="Protractor">
+      <config-file value="" />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavascriptDebugType" factoryName="JavaScript Debug">
+      <method />
+    </configuration>
+    <configuration default="true" type="PyBehaveRunConfigurationType" factoryName="Behave">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PyLettuceRunConfigurationType" factoryName="Lettuce">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Python.DjangoServer" factoryName="Django server">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <module name="diabeticdistress" />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp" factoryName="Gulp.js">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.npm" factoryName="npm">
+      <command value="run" />
+      <scripts />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Unittests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method />
+    </configuration>
+    <configuration default="false" name="train_model" type="PythonConfigurationType" factoryName="Python">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myapp" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myapp/train_model.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="false" name="diabeticdistress" type="Python.DjangoServer" factoryName="Django server" singleton="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="diabeticdistress.settings" />
+      </envs>
+      <option name="SDK_HOME" value="C:\Python312\python.exe" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="diabeticdistress" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <list size="7">
+      <item index="0" class="java.lang.String" itemvalue="Python.train_model" />
+      <item index="1" class="java.lang.String" itemvalue="Django server.diabeticdistress" />
+      <item index="2" class="java.lang.String" itemvalue="Django tests.Test: myapp.randomforest_dataset.csv" />
+      <item index="3" class="java.lang.String" itemvalue="Python.lr_training_code" />
+      <item index="4" class="java.lang.String" itemvalue="Python.xg_boost_training" />
+      <item index="5" class="java.lang.String" itemvalue="Python.lnew" />
+      <item index="6" class="java.lang.String" itemvalue="Django tests.Test: db.sqlite3" />
+    </list>
+    <recent_temporary>
+      <list size="5">
+        <item index="0" class="java.lang.String" itemvalue="Python.xg_boost_training" />
+        <item index="1" class="java.lang.String" itemvalue="Python.lr_training_code" />
+        <item index="2" class="java.lang.String" itemvalue="Django tests.Test: db.sqlite3" />
+        <item index="3" class="java.lang.String" itemvalue="Python.lnew" />
+        <item index="4" class="java.lang.String" itemvalue="Django tests.Test: myapp.randomforest_dataset.csv" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false">
+    <option name="remove_strategy" value="false" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8f398c07-4858-4b5b-89a8-5231c2575532" name="Default" comment="" />
+      <created>1767852539728</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767852539728</updated>
+    </task>
+    <task id="LOCAL-00001" summary="formsandmodelsscreated">
+      <created>1768142489903</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768142489903</updated>
+    </task>
+    <task id="LOCAL-00002" summary="adminhomepagedesigned">
+      <created>1768409352611</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1768409352611</updated>
+    </task>
+    <task id="LOCAL-00003" summary="loginpagedesigned">
+      <created>1768410667049</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1768410667049</updated>
+    </task>
+    <task id="LOCAL-00004" summary="changepassword">
+      <created>1768450959571</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1768450959571</updated>
+    </task>
+    <task id="LOCAL-00005" summary="viewcomplaint">
+      <created>1768451992844</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1768451992844</updated>
+    </task>
+    <task id="LOCAL-00006" summary="viewuser">
+      <created>1768454620801</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1768454620801</updated>
+    </task>
+    <task id="LOCAL-00007" summary="blockedusers">
+      <created>1768455376112</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1768455376112</updated>
+    </task>
+    <task id="LOCAL-00008" summary="formsandmodelsscreated">
+      <created>1768456830876</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1768456830876</updated>
+    </task>
+    <task id="LOCAL-00009" summary="searchinform">
+      <created>1768458647544</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1768458647544</updated>
+    </task>
+    <task id="LOCAL-00010" summary="searchinform">
+      <created>1768458790241</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1768458790241</updated>
+    </task>
+    <task id="LOCAL-00011" summary="logout">
+      <created>1768459566091</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1768459566091</updated>
+    </task>
+    <task id="LOCAL-00012" summary="viewprofile">
+      <created>1768468241333</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1768468241333</updated>
+    </task>
+    <task id="LOCAL-00013" summary="editprofile">
+      <created>1768469761567</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1768469761567</updated>
+    </task>
+    <task id="LOCAL-00014" summary="randomforest">
+      <created>1772808072316</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1772808072316</updated>
+    </task>
+    <task id="LOCAL-00015" summary="randomforest">
+      <created>1772809660708</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1772809660708</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
+    <servers />
+  </component>
+  <component name="TestHistory">
+    <history-entry file="Test__db_sqlite3 - 2026.03.19 at 16h 57m 36s.xml">
+      <configuration name="Test: db.sqlite3" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+    <history-entry file="Test__myapp_randomforest_dataset_csv - 2026.03.05 at 21h 19m 34s.xml">
+      <configuration name="Test: myapp.randomforest_dataset.csv" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+    <history-entry file="Test__myapp_randomforest_dataset_csv - 2026.03.05 at 21h 19m 50s.xml">
+      <configuration name="Test: myapp.randomforest_dataset.csv" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+    <history-entry file="Test__myapp_randomforest_dataset_csv - 2026.03.05 at 21h 20m 02s.xml">
+      <configuration name="Test: myapp.randomforest_dataset.csv" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+    <history-entry file="Test__myapp_randomforest_dataset_csv - 2026.03.05 at 21h 27m 28s.xml">
+      <configuration name="Test: myapp.randomforest_dataset.csv" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+    <history-entry file="Test__myapp_randomforest_dataset_csv - 2026.03.05 at 21h 27m 44s.xml">
+      <configuration name="Test: myapp.randomforest_dataset.csv" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+  </component>
+  <component name="TodoView">
+    <todo-panel id="selected-file">
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+    <todo-panel id="all">
+      <are-packages-shown value="true" />
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-9" y="-9" width="1938" height="1038" extended-state="6" />
+    <editor active="true" />
+    <layout>
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.23135135" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32875144" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="10" side_tool="true" content_ui="tabs" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.16324325" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32978722" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3286052" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.7446808" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.3179669" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Data View" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3286052" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+    </layout>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="processedProjectFiles" value="true" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="RECENTLY_FILTERED_USER_GROUPS">
+                <collection />
+              </option>
+              <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+                <collection />
+              </option>
+              <option name="COLUMN_ORDER">
+                <list>
+                  <option value="0" />
+                  <option value="1" />
+                  <option value="2" />
+                  <option value="3" />
+                </list>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="adminhomepagedesigned" />
+    <MESSAGE value="loginpagedesigned" />
+    <MESSAGE value="changepassword" />
+    <MESSAGE value="viewcomplaint" />
+    <MESSAGE value="viewuser" />
+    <MESSAGE value="blockedusers" />
+    <MESSAGE value="formsandmodelsscreated" />
+    <MESSAGE value="searchinform" />
+    <MESSAGE value="logout" />
+    <MESSAGE value="viewprofile" />
+    <MESSAGE value="editprofile" />
+    <MESSAGE value="userstemplatehome" />
+    <MESSAGE value="randomforest" />
+    <MESSAGE value="initial commit with exclusions" />
+    <MESSAGE value="initial" />
+    <MESSAGE value="Merge branch 'main' of https://github.com/jalala-pv/diabetes-prediction-projectlast&#10;&#10;# Conflicts:&#10;#&#9;README.md" />
+    <option name="LAST_COMMIT_MESSAGE" value="Merge branch 'main' of https://github.com/jalala-pv/diabetes-prediction-projectlast&#10;&#10;# Conflicts:&#10;#&#9;README.md" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="django-line">
+          <url>file://$PROJECT_DIR$/templates/admins/viewcomplaint.html</url>
+          <line>48</line>
+        </line-breakpoint>
+      </breakpoints>
+      <option name="time" value="10" />
+    </breakpoint-manager>
+    <watches-manager />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/templates/users/randomupload.html" />
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="525">
+          <caret line="22" column="0" lean-forward="true" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/diabetes_balanced_high_quality_dataset.csv" />
+    <entry file="file://$APPLICATION_CONFIG_DIR$/consoles/db/5fc9850b-02a4-47f7-a00e-b432e3e3211c/console.sql">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.sqlite_master" />
+    <entry file="file://$PROJECT_DIR$/templates/admins/viewlogs.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1075">
+          <caret line="43" column="15" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="78" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.myapp_users" />
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.myapp_complaints" />
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.django_session" />
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.django_migrations" />
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.myapp_logs" />
+    <entry file="dbDummy://dbtable:/2c799b53/5fc9850b-02a4-47f7-a00e-b432e3e3211c/main.myapp_review" />
+    <entry file="file://$PROJECT_DIR$/diabeticdistress/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="600">
+          <caret line="27" column="0" lean-forward="false" selection-start-line="27" selection-start-column="0" selection-end-line="27" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/editprofile.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="722">
+          <caret line="216" column="9" lean-forward="false" selection-start-line="216" selection-start-column="9" selection-end-line="216" selection-end-column="9" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/viewreply.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-625">
+          <caret line="14" column="66" lean-forward="true" selection-start-line="14" selection-start-column="66" selection-end-line="14" selection-end-column="66" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/viewprofile.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="472">
+          <caret line="189" column="33" lean-forward="false" selection-start-line="189" selection-start-column="33" selection-end-line="189" selection-end-column="33" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/sentcomplaint.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1125">
+          <caret line="45" column="57" lean-forward="true" selection-start-line="45" selection-start-column="57" selection-end-line="45" selection-end-column="57" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="397">
+          <caret line="61" column="10" lean-forward="true" selection-start-line="61" selection-start-column="10" selection-end-line="61" selection-end-column="24" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/users_home.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="274">
+          <caret line="549" column="33" lean-forward="false" selection-start-line="549" selection-start-column="33" selection-end-line="549" selection-end-column="33" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admins/admin_home.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="362">
+          <caret line="183" column="16" lean-forward="true" selection-start-line="183" selection-start-column="16" selection-end-line="183" selection-end-column="46" />
+          <caret line="188" column="16" lean-forward="true" selection-start-line="188" selection-start-column="16" selection-end-line="188" selection-end-column="46" />
+          <caret line="193" column="16" lean-forward="true" selection-start-line="193" selection-start-column="16" selection-end-line="193" selection-end-column="46" />
+          <caret line="198" column="16" lean-forward="true" selection-start-line="198" selection-start-column="16" selection-end-line="198" selection-end-column="46" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admins/viewuser.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="841">
+          <caret line="45" column="16" lean-forward="true" selection-start-line="45" selection-start-column="16" selection-end-line="45" selection-end-column="16" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/media/21-54-2026-01-54-15.jpg" />
+    <entry file="file://$PROJECT_DIR$/media/18-45-2026-22-45-37.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/media/19-17-2026-00-17-54.jpg" />
+    <entry file="file://$PROJECT_DIR$/media/19-43-2026-12-43-58.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/media/19-11-2026-14-11-52.jpg" />
+    <entry file="file://$PROJECT_DIR$/media/18-33-2026-12-33-37.jpg" />
+    <entry file="file://$PROJECT_DIR$/media/01-22-2026-11-22-23.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/media/04-20-2026-13-20-55.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/about.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/carousel-1.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/service-3.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/team-1.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/team-4.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/team-5.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/team-3.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/img/team-2.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/admin/js/main.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/users/blog-single.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/users/contact.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/users/checkout.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/new_randomupload.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3750">
+          <caret line="150" column="14" lean-forward="false" selection-start-line="150" selection-start-column="14" selection-end-line="150" selection-end-column="14" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/new_lr_upload.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1075">
+          <caret line="43" column="20" lean-forward="false" selection-start-line="43" selection-start-column="20" selection-end-line="43" selection-end-column="20" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/users/new_xgbupload.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2450">
+          <caret line="98" column="0" lean-forward="false" selection-start-line="98" selection-start-column="0" selection-end-line="98" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="925">
+          <caret line="38" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="38" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/README.md">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1625">
+          <caret line="65" column="0" lean-forward="false" selection-start-line="65" selection-start-column="0" selection-end-line="65" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.gitignore">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="150">
+          <caret line="6" column="9" lean-forward="false" selection-start-line="6" selection-start-column="9" selection-end-line="6" selection-end-column="9" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/train_model.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="950">
+          <caret line="46" column="36" lean-forward="false" selection-start-line="46" selection-start-column="36" selection-end-line="46" selection-end-column="36" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/xg_boost_training.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="950">
+          <caret line="57" column="91" lean-forward="false" selection-start-line="57" selection-start-column="91" selection-end-line="57" selection-end-column="91" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/lr_training_code.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="925">
+          <caret line="47" column="2" lean-forward="false" selection-start-line="47" selection-start-column="2" selection-end-line="47" selection-end-column="2" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="326">
+          <caret line="667" column="0" lean-forward="true" selection-start-line="667" selection-start-column="0" selection-end-line="667" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

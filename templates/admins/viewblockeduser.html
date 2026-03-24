@@ -1,0 +1,53 @@
+{% extends 'admins/admin_home.html' %}
+{% block body %}
+<style>
+    .data-hdr { display:flex; align-items:center; gap:10px; margin-bottom:20px; }
+    .data-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.2rem; font-weight:700; color:#e8f4f8; }
+    .data-hdr .line { flex:1; height:1px; background:rgba(0,180,216,.12); }
+    .avatar-sm { width:42px; height:42px; border-radius:8px; object-fit:cover; border:2px solid rgba(239,68,68,.25); }
+</style>
+
+<div class="data-hdr">
+    <i class="fas fa-user-slash" style="color:#f87171;"></i>
+    <h2>Blocked Users</h2>
+    <div class="line"></div>
+    <span style="font-size:.8rem;color:#6b8fa3;">Total: {{ Users|length }}</span>
+</div>
+
+<div style="overflow-x:auto;">
+    <table id="registrationTable" class="table">
+        <thead>
+            <tr><th>#</th><th>Photo</th><th>Name</th><th>DOB</th><th>Email</th><th>Phone</th><th>Gender</th><th>Address</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+            {% for i in Users %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td><img src="{{ i.photo }}" class="avatar-sm" alt="{{ i.name }}"></td>
+                <td><strong>{{ i.name }}</strong></td>
+                <td>{{ i.dob }}</td>
+                <td>{{ i.email }}</td>
+                <td>{{ i.phone }}</td>
+                <td>{{ i.gender }}</td>
+                <td style="font-size:.82rem;color:#6b8fa3;">{{ i.place }}, {{ i.city }}<br>{{ i.state }} - {{ i.pin }}</td>
+                <td>
+                    {% if i.status == 'blocked' %}
+                    <a href="/myapp/unblockeduser/{{ i.id }}" class="btn-tbl" style="color:#34d399;border-color:rgba(16,185,129,.2);">
+                        <i class="fas fa-unlock"></i> Unblock
+                    </a>
+                    {% else %}
+                    <span class="badge-green">{{ i.status }}</span>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+{% block scripts %}
+<script>
+$(document).ready(function(){ $('#registrationTable').DataTable({ responsive:true }); });
+</script>
+{% endblock %}
+{% endblock %}

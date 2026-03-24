@@ -1,0 +1,218 @@
+{% extends 'users/users_home.html' %}
+{% block body %}
+<style>
+    .ep-wrap { max-width: 860px; margin: 0 auto; }
+    .ep-card { background:#071318; border:1px solid rgba(0,180,216,.12); border-radius:18px; margin-bottom:20px; overflow:hidden; }
+    .ep-card-hdr { background:#0d1f27; border-bottom:1px solid rgba(0,180,216,.1); padding:18px 24px; display:flex; align-items:center; gap:10px; font-family:'Space Grotesk',sans-serif; font-size:.95rem; font-weight:700; color:#00b4d8; }
+    .ep-card-body { padding:26px; }
+    .inp-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .inp-grp { display:flex; flex-direction:column; gap:6px; }
+    .inp-grp.full { grid-column:1/-1; }
+    .inp-lbl { font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.5px; color:#6b8fa3; }
+    .inp-lbl span { color:#f87171; }
+    .ep-input { background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:10px; padding:11px 14px; color:#e8f4f8; font-family:'Inter',sans-serif; font-size:.9rem; outline:none; transition:all .3s; width:100%; }
+    .ep-input:focus { border-color:#00b4d8; box-shadow:0 0 0 3px rgba(0,180,216,.1); }
+    .ep-input[type="date"]::-webkit-calendar-picker-indicator { filter:invert(.6); }
+    .ep-input.is-invalid { border-color:#ef4444; }
+    .error-msg { color:#f87171; font-size:.75rem; margin-top:3px; display:none; }
+    .error-msg.show { display:block; }
+    /* Gender pills */
+    .gender-pills { display:flex; gap:12px; }
+    .gender-pill input { display:none; }
+    .gender-pill label { padding:10px 22px; background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:50px; font-size:.88rem; cursor:pointer; transition:all .25s; color:#6b8fa3; }
+    .gender-pill input:checked + label { background:rgba(0,180,216,.12); border-color:#00b4d8; color:#00b4d8; font-weight:600; }
+    /* Photo upload */
+    .photo-row { display:grid; grid-template-columns:1fr auto; gap:20px; align-items:start; }
+    .photo-drop { border:2px dashed rgba(0,180,216,.2); border-radius:12px; padding:24px; text-align:center; cursor:pointer; transition:all .3s; background:#0d1f27; }
+    .photo-drop:hover { border-color:#00b4d8; background:rgba(0,180,216,.05); }
+    .photo-drop i { font-size:2rem; color:#6b8fa3; display:block; margin-bottom:8px; }
+    .photo-drop span { font-size:.82rem; color:#6b8fa3; }
+    .photo-preview { width:100px; height:100px; border-radius:12px; object-fit:cover; border:2px solid rgba(0,180,216,.25); }
+    /* Actions */
+    .ep-actions { display:flex; gap:12px; justify-content:flex-end; padding:18px 26px; background:#0d1f27; border-top:1px solid rgba(0,180,216,.1); }
+    .btn-save { padding:12px 28px; background:linear-gradient(135deg,#00b4d8,#0096c7); border:none; border-radius:10px; color:#020c10; font-family:'Space Grotesk',sans-serif; font-size:.92rem; font-weight:700; cursor:pointer; transition:all .3s; box-shadow:0 4px 14px rgba(0,180,216,.3); }
+    .btn-save:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(0,180,216,.45); }
+    .btn-outline { padding:11px 22px; background:transparent; border:1px solid rgba(0,180,216,.2); border-radius:10px; color:#6b8fa3; text-decoration:none; font-size:.9rem; transition:all .3s; }
+    .btn-outline:hover { border-color:#00b4d8; color:#00b4d8; text-decoration:none; }
+    @media(max-width:640px) { .inp-grid{grid-template-columns:1fr;} .photo-row{grid-template-columns:1fr;} .ep-actions{flex-direction:column;} }
+</style>
+
+<div class="ep-wrap">
+    <form method="post" action="/myapp/editprofile_post/" enctype="multipart/form-data" id="editProfileForm">
+        {% csrf_token %}
+        <input type="hidden" name="id" value="{{ data.id }}">
+
+        <!-- Personal Info -->
+        <div class="ep-card">
+            <div class="ep-card-hdr"><i class="fas fa-user"></i> Personal Information</div>
+            <div class="ep-card-body">
+                <div class="inp-grid">
+                    <div class="inp-grp">
+                        <label class="inp-lbl">Full Name <span>*</span></label>
+                        <input type="text" name="fullname" class="ep-input" id="fullname" value="{{ data.name }}" placeholder="Enter your full name" required>
+                        <div class="error-msg" id="fullnameError">Name should only contain letters and spaces</div>
+                    </div>
+                    <div class="inp-grp">
+                        <label class="inp-lbl">Date of Birth <span>*</span></label>
+                        <input type="date" class="ep-input" name="dob" id="dob" value="{{ data.dob|date:'Y-m-d' }}" required>
+                        <div class="error-msg" id="dobError">You must be at least 18 years old</div>
+                    </div>
+                    <div class="inp-grp">
+                        <label class="inp-lbl">Email Address <span>*</span></label>
+                        <input type="email" class="ep-input" id="email" name="email" value="{{ data.email }}" placeholder="example@gmail.com" required>
+                        <div class="error-msg" id="emailError">Must be a valid @gmail.com address</div>
+                    </div>
+                    <div class="inp-grp">
+                        <label class="inp-lbl">Phone Number <span>*</span></label>
+                        <input type="tel" class="ep-input" id="phone" name="phoneno" value="{{ data.phone }}" placeholder="10-digit phone number" required>
+                        <div class="error-msg" id="phoneError">Phone must be exactly 10 digits</div>
+                    </div>
+                    <div class="inp-grp full">
+                        <label class="inp-lbl">Gender <span>*</span></label>
+                        <div class="gender-pills">
+                            <div class="gender-pill"><input type="radio" name="gender" id="male" value="male" {% if data.gender == 'male' %}checked{% endif %} required><label for="male"><i class="fas fa-mars me-2"></i>Male</label></div>
+                            <div class="gender-pill"><input type="radio" name="gender" id="female" value="female" {% if data.gender == 'female' %}checked{% endif %} required><label for="female"><i class="fas fa-venus me-2"></i>Female</label></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Address Info -->
+{#        <div class="ep-card">#}
+{#            <div class="ep-card-hdr"><i class="fas fa-map-marker-alt"></i> Address Information</div>#}
+{#            <div class="ep-card-body">#}
+{#                <div class="inp-grid">#}
+{#                    <div class="inp-grp full">#}
+{#                        <label class="inp-lbl">House Name / Place</label>#}
+{#                        <input type="text" name="place" class="ep-input" id="place" value="{{ data.place }}" placeholder="Enter house name or place">#}
+{#                        <div class="error-msg" id="placeError">Place name contains invalid characters</div>#}
+{#                    </div>#}
+{#                    <div class="inp-grp">#}
+{#                        <label class="inp-lbl">City</label>#}
+{#                        <input type="text" name="city" class="ep-input" id="city" value="{{ data.city }}" placeholder="Enter city">#}
+{#                    </div>#}
+{#                    <div class="inp-grp">#}
+{#                        <label class="inp-lbl">District</label>#}
+{#                        <input type="text" name="district" class="ep-input" id="district" value="{{ data.district }}" placeholder="Enter district">#}
+{#                    </div>#}
+{#                    <div class="inp-grp">#}
+{#                        <label class="inp-lbl">State</label>#}
+{#                        <input type="text" name="state" class="ep-input" id="state" value="{{ data.state }}" placeholder="Enter state">#}
+{#                    </div>#}
+{#                    <div class="inp-grp">#}
+{#                        <label class="inp-lbl">Pincode</label>#}
+{#                        <input type="text" name="pincode" class="ep-input" id="pincode" value="{{ data.pin }}" placeholder="Enter 6-digit pincode">#}
+{#                        <div class="error-msg" id="pincodeError">Pincode must be 6 digits</div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#        </div>#}
+
+        <!-- Photo -->
+        <div class="ep-card">
+            <div class="ep-card-hdr"><i class="fas fa-camera"></i> Profile Photo</div>
+            <div class="ep-card-body">
+                <div class="photo-row">
+                    <div>
+                        <label for="photo" class="photo-drop">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span>Click to upload (JPG/PNG) or drag & drop</span>
+                        </label>
+                        <input type="file" id="photo" name="photo" accept="image/*" style="display:none;">
+                        <div class="error-msg" id="photoError">Only JPG, JPEG, PNG images are accepted</div>
+                    </div>
+                    <img src="{{ data.photo }}" alt="Profile" class="photo-preview" id="photoPreview">
+                </div>
+            </div>
+        </div>
+
+        <div class="ep-actions">
+            <a href="/myapp/viewprofile_get/" class="btn-outline">Cancel</a>
+            <button type="submit" class="btn-save"><i class="fas fa-save me-2"></i>Save Changes</button>
+        </div>
+    </form>
+</div>
+
+<script>
+// Preview Photo logic
+document.getElementById('photo').addEventListener('change', function(){
+    if (this.files && this.files[0]) {
+        const reader = new FileReader();
+        reader.onload = e => { document.getElementById('photoPreview').src = e.target.result; };
+        reader.readAsDataURL(this.files[0]);
+    }
+});
+
+document.getElementById('editProfileForm').addEventListener('submit', function(e){
+    e.preventDefault(); // Stop form from submitting immediately
+    let valid = true;
+
+    // Reset errors
+    document.querySelectorAll('.error-msg').forEach(el => el.classList.remove('show'));
+
+    // 1. Name Validation
+    const name = document.getElementById('fullname').value.trim();
+    if (!/^[a-zA-Z\s]+$/.test(name)) {
+        document.getElementById('fullnameError').classList.add('show');
+        valid = false;
+    }
+
+    // 2. Email Validation
+    const email = document.getElementById('email').value.trim();
+    if (!/^[a-zA-Z0-9._%+-]+@gmail\.com$/.test(email)) {
+        document.getElementById('emailError').classList.add('show');
+        valid = false;
+    }
+
+    // 3. Phone Validation
+    const phone = document.getElementById('phone').value.trim();
+    if (!/^[0-9]{10}$/.test(phone)) {
+        document.getElementById('phoneError').classList.add('show');
+        valid = false;
+    }
+
+    // 4. DOB/Age Validation
+    const dob = document.getElementById('dob').value;
+    if (dob) {
+        const today = new Date(), bd = new Date(dob);
+        let age = today.getFullYear() - bd.getFullYear();
+        const m = today.getMonth() - bd.getMonth();
+        if (m < 0 || (m === 0 && today.getDate() < bd.getDate())) age--;
+        if (age < 18) {
+            document.getElementById('dobError').classList.add('show');
+            valid = false;
+        }
+    }
+
+    // 5. Pincode Validation (SAFE CHECK)
+    const pinElement = document.getElementById('pincode');
+    if (pinElement) { // Only check if the element exists in HTML
+        const pin = pinElement.value.trim();
+        if (pin && !/^[0-9]{6}$/.test(pin)) {
+            document.getElementById('pincodeError').classList.add('show');
+            valid = false;
+        }
+    }
+
+    // 6. Photo Extension Validation
+    const photoInput = document.getElementById('photo');
+    if (photoInput.value) {
+        const filePath = photoInput.value;
+        const allowedExtensions = /(\.jpg|\.jpeg|\.png)$/i;
+        if (!allowedExtensions.exec(filePath)) {
+            document.getElementById('photoError').classList.add('show');
+            valid = false;
+        }
+    }
+
+    // FINAL SUBMIT
+    if (valid) {
+        console.log("Validation successful, submitting form...");
+        this.submit();
+    } else {
+        console.log("Validation failed.");
+    }
+});
+</script>
+{% endblock %}

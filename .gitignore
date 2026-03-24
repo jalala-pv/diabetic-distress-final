@@ -1,0 +1,7 @@
+myapp/new_diabetes_rf_model1.pkl
+myapp/diabetes_xgb_model.pkl
+myapp/diabetes_lr_model.pkl
+*.pkl
+__pycache__/
+db.sqlite3
+myapp/randomforest_dataset.csv

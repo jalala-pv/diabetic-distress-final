@@ -1,0 +1,78 @@
+{% extends 'admins/admin_home.html' %}
+{% block body %}
+<style>
+    .data-hdr { display:flex; align-items:center; gap:10px; margin-bottom:20px; }
+    .data-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.2rem; font-weight:700; color:#e8f4f8; }
+    .data-hdr .line { flex:1; height:1px; background:rgba(0,180,216,.12); }
+    .filter-row { display:flex; gap:16px; margin-bottom:20px; flex-wrap:wrap; }
+    .filter-grp { display:flex; flex-direction:column; gap:5px; }
+    .filter-grp label { font-size:.72rem; font-weight:600; text-transform:uppercase; letter-spacing:.5px; color:#6b8fa3; }
+    .filter-grp input[type="date"] { background:#0d1f27; border:1px solid rgba(0,180,216,.12); border-radius:8px; padding:8px 12px; color:#e8f4f8; font-family:'Inter',sans-serif; font-size:.85rem; outline:none; transition:all .3s; }
+    .filter-grp input[type="date"]:focus { border-color:#00b4d8; }
+    .filter-grp input[type="date"]::-webkit-calendar-picker-indicator { filter:invert(0.6); }
+</style>
+
+<div class="data-hdr">
+    <i class="fas fa-database" style="color:#00b4d8;"></i>
+    <h2>Prediction Logs</h2>
+    <div class="line"></div>
+    <span style="font-size:.8rem;color:#6b8fa3;">Total: {{ logs|length }}</span>
+</div>
+
+<div class="filter-row">
+    <div class="filter-grp">
+        <label for="fromDate">From Date</label>
+        <input type="date" id="fromDate">
+    </div>
+    <div class="filter-grp">
+        <label for="toDate">To Date</label>
+        <input type="date" id="toDate">
+    </div>
+</div>
+
+<div style="overflow-x:auto;">
+    <table class="table" id="complaintTable">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>User</th>
+                <th>Result</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for i in logs %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td>{{ i.date }}</td>
+                <td>{{ i.time }}</td>
+                <td><strong>{{ i.USER.name }}</strong></td>
+                <td>
+                    {% if "Low" in i.result %}<span class="badge-teal">{{ i.result }}</span>
+                    {% elif "Moderate" in i.result %}<span style="background:rgba(245,158,11,.12);color:#fbbf24;border:1px solid rgba(245,158,11,.2);padding:4px 10px;border-radius:6px;font-size:.75rem;font-weight:600;">{{ i.result }}</span>
+                    {% elif "High" in i.result %}<span class="badge-red">{{ i.result }}</span>
+                    {% else %}{{ i.result }}{% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+{% block scripts %}
+<script>
+$.fn.dataTable.ext.search.push(function(s, data) {
+    const min = document.getElementById('fromDate').value;
+    const max = document.getElementById('toDate').value;
+    const d = new Date(data[1]);
+    if ((!min || d >= new Date(min)) && (!max || d <= new Date(max))) return true;
+    return false;
+});
+$(document).ready(function(){
+    const t = $('#complaintTable').DataTable({ pageLength:10, responsive:true });
+    $('#fromDate, #toDate').on('change', function(){ t.draw(); });
+});
+</script>
+{% endblock %}
+{% endblock %}

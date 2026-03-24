@@ -1,0 +1,63 @@
+{% extends 'admins/admin_home.html' %}
+{% block body %}
+<style>
+    .data-hdr { display:flex; align-items:center; gap:10px; margin-bottom:20px; }
+    .data-hdr h2 { font-family:'Space Grotesk',sans-serif; font-size:1.2rem; font-weight:700; color:#e8f4f8; }
+    .data-hdr .line { flex:1; height:1px; background:rgba(0,180,216,.12); }
+    .avatar-sm { width:42px; height:42px; border-radius:8px; object-fit:cover; border:2px solid rgba(0,180,216,.2); }
+</style>
+
+<div class="data-hdr">
+    <i class="fas fa-users" style="color:#00b4d8;"></i>
+    <h2>Registered Users</h2>
+    <div class="line"></div>
+    <span style="font-size:.8rem;color:#6b8fa3;">Total: {{ Users|length }}</span>
+</div>
+
+<table id="registrationTable" class="table">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Photo</th>
+            <th>Name</th>
+            <th>DOB</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Gender</th>
+{#            <th>Address</th>#}
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for i in Users %}
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td><img src="{{ i.photo }}" class="avatar-sm" alt="{{ i.name }}"></td>
+            <td><strong>{{ i.name }}</strong></td>
+            <td>{{ i.dob }}</td>
+            <td>{{ i.email }}</td>
+            <td>{{ i.phone }}</td>
+            <td>
+                {% if i.gender == 'male' %}<span class="badge-teal"><i class="fas fa-mars me-1"></i>Male</span>
+                {% elif i.gender == 'female' %}<span style="background:rgba(249,168,212,.12);color:#f9a8d4;border:1px solid rgba(249,168,212,.25);padding:4px 10px;border-radius:6px;font-size:.75rem;font-weight:600;"><i class="fas fa-venus me-1"></i>Female</span>
+                {% else %}{{ i.gender }}{% endif %}
+            </td>
+{#            <td style="font-size:.82rem;color:#6b8fa3;">{{ i.place }}, {{ i.city }}<br>{{ i.state }} - {{ i.pin }}</td>#}
+            <td>
+                {% if i.status == 'pending' %}
+                    <a href="/myapp/blockeduser/{{ i.id }}" class="btn-tbl danger"><i class="fas fa-ban"></i> Block</a>
+                {% else %}
+                    <span class="badge-green">{{ i.status }}</span>
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% block scripts %}
+<script>
+$(document).ready(function(){ $('#registrationTable').DataTable({ responsive: true }); });
+</script>
+{% endblock %}
+{% endblock %}

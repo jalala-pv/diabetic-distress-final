@@ -1,0 +1,151 @@
+{% extends 'users/users_home.html' %}
+{% block body %}
+
+<style>
+    /* ── Prediction Page Styles ── */
+    .pred-container { max-width: 1100px; margin: 0 auto; padding-bottom: 50px; }
+    .pred-header { text-align: center; margin-bottom: 32px; }
+    .pred-header .model-badge {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: rgba(0,180,216,0.1); border: 1px solid rgba(0,180,216,0.2);
+        border-radius: 50px; padding: 6px 18px;
+        font-size: 0.78rem; font-weight: 600; color: #00b4d8; margin-bottom: 14px;
+    }
+    .pred-header h1 {
+        font-family: 'Space Grotesk', sans-serif; font-size: 2.2rem; font-weight: 700;
+        background: linear-gradient(90deg, #00b4d8, #48cae4);
+        -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .pred-header p { color: #6b8fa3; font-size: 0.95rem; margin-top: 6px; }
+
+    .pred-card {
+        background: #071318; border: 1px solid rgba(0,180,216,0.12); border-radius: 20px;
+        padding: 36px; margin-bottom: 24px; box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    }
+    .pred-card-title {
+        font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; font-weight: 700;
+        color: #e8f4f8; margin-bottom: 24px; padding-bottom: 14px;
+        border-bottom: 1px solid rgba(0,180,216,0.12);
+        display: flex; align-items: center; gap: 10px;
+    }
+    .pred-card-title i { color: #00b4d8; }
+
+    .input-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: 18px; margin-bottom: 24px; }
+    .input-group { display: flex; flex-direction: column; }
+    .input-group label { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; color: #6b8fa3; margin-bottom: 7px; letter-spacing: 0.5px;}
+
+    .input-group input, .input-group select {
+        padding: 11px 14px; background: #0d1f27 !important; border: 1px solid rgba(0,180,216,0.12) !important;
+        border-radius: 10px !important; color: #e8f4f8 !important; font-size: .9rem; width: 100%; outline: none; transition: 0.3s;
+    }
+
+    .btn-predict {
+        display: block; width: auto; margin: 10px auto; padding: 15px 50px;
+        background: linear-gradient(135deg, #00b4d8, #0096c7); border: none; border-radius: 50px;
+        color: #020c10; font-family: 'Space Grotesk',sans-serif; font-size: 1rem; font-weight: 700;
+        cursor: pointer; box-shadow: 0 6px 20px rgba(0,180,216,.35); text-transform: uppercase;
+    }
+
+    .result-value {
+        font-family: 'Space Grotesk',sans-serif; font-size: 2.2rem; font-weight: 800;
+        display: inline-block; padding: 14px 40px; border-radius: 15px; margin-top: 10px;
+        color: #020c10;
+    }
+    .result-value.low { background: linear-gradient(135deg,#00b4d8,#48cae4); }
+    .result-value.moderate { background: linear-gradient(135deg,#f59e0b,#fcd34d); }
+    .result-value.high { background: linear-gradient(135deg,#ef4444,#f87171); color: #fff; }
+
+    .prob-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 20px; }
+    .prob-item { background: #0d1f27; border: 1px solid rgba(0,180,216,0.12); border-radius: 14px; padding: 22px 10px; text-align: center; }
+    .prob-value { font-family: 'Space Grotesk',sans-serif; font-size: 1.8rem; font-weight: 700; }
+
+    .shap-img { max-width: 100%; height: auto; border-radius: 14px; background: white; padding: 10px; margin-top: 16px; }
+    .lime-list { list-style: none; padding: 0; }
+    .lime-list li { background: #0d1f27; border-left: 4px solid #00b4d8; padding: 14px 18px; border-radius: 10px; color: #e8f4f8; margin-bottom: 12px; }
+
+    @media (max-width: 768px) { .input-grid, .prob-grid { grid-template-columns: 1fr; } }
+</style>
+
+<div class="pred-container">
+    <div class="pred-header">
+        <div class="model-badge"><i class="fas fa-tree"></i> Random Forest Model</div>
+        <h1>Diabetes Distress Prediction</h1>
+        <p>Analyze emotional burden using 21 key clinical parameters</p>
+    </div>
+
+    <div class="pred-card">
+        <div class="pred-card-title"><i class="fas fa-clipboard-list"></i> Patient Health Parameters</div>
+        <form method="POST" action="">
+            {% csrf_token %}
+            <div class="input-grid">
+                <div class="input-group"><label>High Blood Pressure</label><select name="HighBP" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>High Cholesterol</label><select name="HighChol" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>Cholesterol Check</label><select name="CholCheck" required><option value="1">Yes (1)</option><option value="0">No (0)</option></select></div>
+                <div class="input-group"><label>BMI</label><input type="number" step="0.1" name="BMI" placeholder="e.g., 28.5" required></div>
+                <div class="input-group"><label>Smoker</label><select name="Smoker" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+
+                <div class="input-group"><label>Stroke History</label><select name="Stroke" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>Heart Disease</label><select name="HeartDiseaseorAttack" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>Physical Activity</label><select name="PhysActivity" required><option value="1">Yes (1)</option><option value="0">No (0)</option></select></div>
+                <div class="input-group"><label>Fruits Intake</label><select name="Fruits" required><option value="1">Yes (1)</option><option value="0">No (0)</option></select></div>
+                <div class="input-group"><label>Vegetables Intake</label><select name="Veggies" required><option value="1">Yes (1)</option><option value="0">No (0)</option></select></div>
+
+                <div class="input-group"><label>Heavy Alcohol</label><select name="HvyAlcoholConsump" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>Healthcare Access</label><select name="AnyHealthcare" required><option value="1">Yes (1)</option><option value="0">No (0)</option></select></div>
+                <div class="input-group"><label>No Doctor (Cost)</label><select name="NoDocbcCost" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>General Health (1-5)</label><select name="GenHlth" required><option value="1">1-Excellent</option><option value="2">2-Very Good</option><option value="3">3-Good</option><option value="4">4-Fair</option><option value="5">5-Poor</option></select></div>
+                <div class="input-group"><label>Mental Health Days</label><input type="number" name="MentHlth" min="0" max="30" placeholder="0-30" required></div>
+
+                <div class="input-group"><label>Physical Health Days</label><input type="number" name="PhysHlth" min="0" max="30" placeholder="0-30" required></div>
+                <div class="input-group"><label>Difficulty Walking</label><select name="DiffWalk" required><option value="0">No (0)</option><option value="1">Yes (1)</option></select></div>
+                <div class="input-group"><label>Sex</label><select name="Sex" required><option value="0">Female</option><option value="1">Male</option></select></div>
+                <div class="input-group"><label>Age Category (1-13)</label><select name="Age" required>{% for i in "123456789"|make_list %}<option value="{{i}}">{{i}}</option>{% endfor %}<option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></div>
+                <div class="input-group"><label>Education (1-6)</label><select name="Education" required><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></div>
+                <div class="input-group"><label>Income Level (1-8)</label><select name="Income" required>{% for i in "12345678"|make_list %}<option value="{{i}}">{{i}}</option>{% endfor %}</select></div>
+            </div>
+            <div style="text-align:center;">
+                <button type="submit" class="btn-predict">PREDICT DISTRESS LEVEL</button>
+            </div>
+        </form>
+    </div>
+
+    {% if result %}
+    <div class="pred-card" style="text-align: center;">
+        <div class="result-label" style="color: #6b8fa3; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 10px;">Prediction Result</div>
+        <div class="result-value {% if 'Low' in result %}low{% elif 'Moderate' in result %}moderate{% else %}high{% endif %}">{{ result }}</div>
+    </div>
+    {% endif %}
+
+    {% if stage_score %}
+    <div class="pred-card">
+        <div class="pred-card-title"><i class="fas fa-chart-pie"></i> Probability Distribution</div>
+        <div class="prob-grid">
+            <div class="prob-item"><div class="prob-label" style="color:#6b8fa3">Low</div><div class="prob-value" style="color:#48cae4">{{ stage_score.LowDistress }}%</div></div>
+            <div class="prob-item"><div class="prob-label" style="color:#6b8fa3">Moderate</div><div class="prob-value" style="color:#f59e0b">{{ stage_score.ModerateDistress }}%</div></div>
+            <div class="prob-item"><div class="prob-label" style="color:#6b8fa3">High</div><div class="prob-value" style="color:#f87171">{{ stage_score.HighDistress }}%</div></div>
+        </div>
+    </div>
+    {% endif %}
+
+    {% if explanation_plot %}
+    <div class="pred-card">
+        <div class="pred-card-title"><i class="fas fa-project-diagram"></i> SHAP Feature Importance</div>
+        <div style="text-align:center;">
+            <img class="shap-img" src="data:image/png;base64,{{ explanation_plot }}" alt="SHAP Plot">
+        </div>
+    </div>
+    {% endif %}
+
+    {% if lime_text %}
+    <div class="pred-card">
+        <div class="pred-card-title"><i class="fas fa-lightbulb"></i> AI Explanation (LIME)</div>
+        <ul class="lime-list">
+            {% for line in lime_text %}
+                <li><i class="fas fa-info-circle me-2"></i> {{ line }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+</div>
+
+{% endblock %}
